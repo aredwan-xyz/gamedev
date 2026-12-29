@@ -418,6 +418,7 @@
 
 - **[Presskit()](https://dopresskit.com/)** — Free tool for generating professional press kits for your game. *(Free)*
 - **[SteamDB](https://steamdb.info/)** — Track Steam sales, player counts, and competitor analysis. *(Free)*
+- **[SteamPageAudit](https://steampageaudit.com)** — Free Steam store page audit with score and top issue, no signup; optional $29 one-time decision report (percentile vs 596 unreleased games, wishlist/follower x7-x20 sales estimate) and $149 human review. *(Freemium)*
 - **[GameAnalytics](https://gameanalytics.com/)** — Free analytics platform built specifically for games. *(Free)*
 - **[Unity Gaming Services Analytics](https://unity.com/solutions/gaming-services)** — Player analytics, remote config, and A/B testing. *(Freemium)*
 - **[PlayFab (Microsoft)](https://playfab.com/)** — Backend-as-a-Service for games: player data, leaderboards, economy, and analytics. *(Freemium)*
